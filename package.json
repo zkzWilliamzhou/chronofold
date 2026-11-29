@@ -1,0 +1,14 @@
+{
+  "name": "chronofold",
+  "version": "0.1.0",
+  "description": "A deterministic JavaScript clock with named checkpoints, rewind and replay verification for Date, timers, performance.now and seeded randomness.",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "exports": { ".": "./src/index.js", "./package.json": "./package.json" },
+  "bin": { "chronofold": "./src/cli.js" },
+  "files": ["src", "README.md", "LICENSE"],
+  "scripts": { "test": "node --test test/", "bench": "node bench.mjs" },
+  "keywords": ["deterministic", "fake-timers", "clock", "seed", "replay", "zero-dependency"],
+  "license": "MIT",
+  "sideEffects": false
+}
