@@ -1,5 +1,5 @@
 {
-  "name": "@zkzwilliamzhou/chronofold",
+  "name": "@zkz-william/chronofold",
   "version": "0.1.0",
   "description": "A deterministic JavaScript clock with named checkpoints, rewind and replay verification for Date, timers, performance.now and seeded randomness.",
   "type": "module",
