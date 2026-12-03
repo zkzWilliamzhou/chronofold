@@ -1,5 +1,7 @@
 # Chronofold
 
+> **Install note (2026-12-03):** this project is not yet published to npm/PyPI. Install directly from GitHub until the first registry release.
+
 A deterministic clock for JavaScript tests: one controllable timeline for `Date`, timers,
 `performance.now()`, and seeded randomness, with named checkpoints, rewind, and replay
 verification. Zero runtime dependencies, ESM, Node >= 20, browser-compatible core.
@@ -14,7 +16,7 @@ verification. Zero runtime dependencies, ESM, Node >= 20, browser-compatible cor
 ## Install
 
 ```sh
-npm install chronofold
+npm installNone github:zkzWilliamzhou/chronofold
 ```
 
 ## Quick start
