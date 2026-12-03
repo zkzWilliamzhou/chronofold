@@ -1,6 +1,6 @@
 # Chronofold
 
-> **Install note (2026-12-03):** this project is not yet published to npm/PyPI. Install directly from GitHub until the first registry release.
+> **Install note (2026-12-03):** this project is not yet published to npm/PyPI. Source version is 0.1.0. Install directly from GitHub until the first registry release.
 
 A deterministic clock for JavaScript tests: one controllable timeline for `Date`, timers,
 `performance.now()`, and seeded randomness, with named checkpoints, rewind, and replay
